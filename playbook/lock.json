@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "fetchUrl": "git@example.invalid:your-org/design-system-playbook.git",
+    "ref": "refs/tags/v1.0.0",
+    "commit": "0000000000000000000000000000000000000000"
+  },
+  "entrypoints": {
+    "always": [
+      "skills/design-system-rules/SKILL.md",
+      "skills/design-system-catalog/SKILL.md"
+    ],
+    "whenScaffolding": [
+      "skills/design-system-project-setup/SKILL.md"
+    ],
+    "whenRestoringReference": [
+      "skills/design-system-reference-ui-restoration/SKILL.md"
+    ]
+  }
+}

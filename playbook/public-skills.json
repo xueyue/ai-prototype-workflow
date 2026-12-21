@@ -1,0 +1,32 @@
+{
+  "shadcn": {
+    "fetchUrl": "https://github.com/shadcn-ui/ui.git",
+    "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+    "entrypoint": "skills/shadcn/SKILL.md"
+  },
+  "ant-design": {
+    "fetchUrl": "https://github.com/ant-design/antd-skill.git",
+    "commit": "e65d2d3da9a2a129885131f5aeffe2c9037f83cb",
+    "entrypoint": "skills/ant-design/SKILL.md"
+  },
+  "ui-ux-pro-max": {
+    "fetchUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+    "commit": "b8226e237e5815461b704137c615b7140033b2b7",
+    "entrypoint": ".claude/skills/ui-ux-pro-max/SKILL.md"
+  },
+  "web-design-guidelines": {
+    "fetchUrl": "https://github.com/vercel-labs/agent-skills.git",
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "entrypoint": "skills/web-design-guidelines/SKILL.md"
+  },
+  "extract-design-md": {
+    "fetchUrl": "https://github.com/google-labs-code/stitch-skills.git",
+    "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+    "entrypoint": "plugins/stitch-design/skills/extract-design-md/SKILL.md"
+  },
+  "frontend-design": {
+    "fetchUrl": "https://github.com/anthropics/skills.git",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "entrypoint": "skills/frontend-design/SKILL.md"
+  }
+}
